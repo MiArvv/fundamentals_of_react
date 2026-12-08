@@ -1,16 +1,10 @@
-function example () {
+function secondAssignment () {
 
-    let name = "React";
-    name = "Next.js";
-    console.log(`Name: ${name}`);
+    const movie = { title: "Inception", year: 2010, director: "Nolan" };
 
-    let age = 21;
-    age = 22;
-    console.log(`Age: ${age}`);
-
-    const birthYear = 2000;
-    console.log(`Year: ${birthYear}`);
+    const  {title, year} = movie;
     
+    console.log(`The movie "${title}" was released in ${year}.`)
 }
 
-example();
+secondAssignment();
