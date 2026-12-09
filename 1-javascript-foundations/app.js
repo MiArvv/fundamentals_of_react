@@ -1,20 +1,18 @@
-function fifthAssignment () {
+function sixthAssignment () {
 
-const users = [
+const animals = ['dog', 'cat', 'dog', 'bird', 'cat', 'dog'];
 
-  { name: 'Anna', active: true },
+// Count how many times each animal appears
 
-  { name: 'Tom', active: false },
+const count = animals.reduce((acc, animal) => {
 
-  { name: 'Luna', active: true }
+  acc[animal] = (acc[animal] || 0) + 1;
 
-];
+  return acc;
 
-const activeUsers = users.filter(user => 
-    user.active
-);
+}, {});
 
-console.log(activeUsers);
+console.log(count); 
 }
 
-fifthAssignment();
+sixthAssignment();
