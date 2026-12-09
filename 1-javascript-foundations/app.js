@@ -1,10 +1,19 @@
-function secondAssignment () {
+function thirdAssignment () {
 
-    const movie = { title: "Inception", year: 2010, director: "Nolan" };
+    const calculate = (a, b) => {
 
-    const  {title, year} = movie;
-    
-    console.log(`The movie "${title}" was released in ${year}.`)
+    const add = [a + b];
+    const subtract = [a - b];
+    const multiply = [a * b];
+    const divide = [a / b];
+
+    return [add, subtract, multiply, divide];
+
 }
 
-secondAssignment();
+const [add, subtract, multiply, divide] = calculate(6, 8);
+
+console.log(`6 * 8 = ${multiply}`)
+}
+
+thirdAssignment();
