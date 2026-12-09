@@ -1,19 +1,12 @@
-function thirdAssignment () {
+function fourthAssignment () {
 
-    const calculate = (a, b) => {
+const names = ['alice', 'bob', 'carol'];
 
-    const add = [a + b];
-    const subtract = [a - b];
-    const multiply = [a * b];
-    const divide = [a / b];
+const capitalized = names.map(name => {
+    return name.charAt(0).toUpperCase() + name.slice(1);
+});
 
-    return [add, subtract, multiply, divide];
-
+console.log(capitalized); 
 }
 
-const [add, subtract, multiply, divide] = calculate(6, 8);
-
-console.log(`6 * 8 = ${multiply}`)
-}
-
-thirdAssignment();
+fourthAssignment();
