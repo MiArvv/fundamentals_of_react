@@ -1,12 +1,20 @@
-function fourthAssignment () {
+function fifthAssignment () {
 
-const names = ['alice', 'bob', 'carol'];
+const users = [
 
-const capitalized = names.map(name => {
-    return name.charAt(0).toUpperCase() + name.slice(1);
-});
+  { name: 'Anna', active: true },
 
-console.log(capitalized); 
+  { name: 'Tom', active: false },
+
+  { name: 'Luna', active: true }
+
+];
+
+const activeUsers = users.filter(user => 
+    user.active
+);
+
+console.log(activeUsers);
 }
 
-fourthAssignment();
+fifthAssignment();
